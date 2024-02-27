@@ -1,0 +1,3 @@
+Vélmenni II VEX 5 pro
+Vélmenni II seinni áfangi í vélmennum þar sem nemendur byggja og forrita vélmenni til að leysa hinar ýmsu þrautir. Í áfanganum gera nemendur stórt verkefni sem nemendur hanna sjálfir með með VEX tölvu og vélbúnaði forritað í C++. Nemendur gera verkáætlun og verkefnið er brotið niður í minnstu einingar. Logskrár, verkefnalýsing, auðlindir þ.e vébúnaður og hugbúnaður sem þarf, flæðirit, sauðakóði og innleiðing. Öllu er steypt saman í lokaskýrslu og vef sem er með góðri framsetningu og aðgengilegur.  Lokaverkefnið er Vex keppni með fyrirfram ákveðinni keppnisbraut og  reglum sem nemendur þurfa fara eftir.
+
