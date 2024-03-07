@@ -21,7 +21,7 @@ Hér er lesefni um [V5 tölvuna](https://kb.vex.com/hc/en-us/articles/3600606623
 [SmartMotor](https://kb.vex.com/hc/en-us/articles/360060929971-Understanding-V5-Smart-Motors)
 
 ## Forritun í V5 pro
-[Forritun][(https://kb.vex.com/hc/en-us/categories/360002333191-V5?sc=vexcode-v5)](https://kb.vex.com/hc/en-us/categories/360002333191-V5?sc=vexcode-v5#section-19498638342548)
+[Forritun](https://kb.vex.com/hc/en-us/categories/360002333191-V5?sc=vexcode-v5#section-19498638342548)
 
 ## V5 Klasar
 Skoðið vel þetta efni hér um Vex klasasafnið: [Vex Klasasafn](https://api.vexcode.cloud/v5/)
