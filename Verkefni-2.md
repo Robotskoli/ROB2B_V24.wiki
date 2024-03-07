@@ -1,0 +1,2 @@
+Gírar og hlutföll er megin hluti allra mótóra hvort sem þeir nota dísel, kol, kjarnorku eða rafmagn.
+Klárið Lab "Machanical Advantage" [Hér](https://education.vex.com/stemlabs/v5/stem-labs/mechanical-advantage/applying-gears-to-this-build)
