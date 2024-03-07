@@ -10,4 +10,5 @@ Skil:
 1. Kóði 20%
 
 Bjargir:
-* [Mótor](https://kb.vex.com/hc/en-us/articles/360035590932-Using-Gear-Ratios-with-the-V5-Motor)
+* [Gírar](https://kb.vex.com/hc/en-us/articles/360035590932-Using-Gear-Ratios-with-the-V5-Motor)
+* [Mótor](https://kb.vex.com/hc/en-us/articles/360035591332-V5-Motor-Overview)
