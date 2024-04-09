@@ -11,3 +11,9 @@ Samsetning leiðbeiningar [hér](https://kb.vex.com/hc/en-us/articles/5191917493
 
 ### 3.hluti 50 stig
 Búð til ykkar eigin braut þ.e leið sem vélmenni fer með hjálp GPS
+Kóði til að styðjast við
+1. Drive to location (GPS þekkt byrjunarstaða)
+1. Drive to location (breytileg byrjubarstaða eða óþekkt)
+1. Drive to location (nota tangent eða hornaföll, óþekkt byrjunarstaða)
+1. Drive to location (Þekkt byrjunarstaða keyrir fyrst eftir x ás svo y ás)
+
