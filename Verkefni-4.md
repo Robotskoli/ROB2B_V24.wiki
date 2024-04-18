@@ -7,7 +7,7 @@ Vélmenni má vera þar sem þið veljið í upphafi :-)
 
 ## skil
 
-1. Gera sudo kód áður en þið byrjið að kóða
+1. Gera sauðakóða áður en þið byrjið að kóða
 1. Þetta verkefni er sem sagt í 3 hlutum gera video af hverjum
 1. Skila kóða
 
