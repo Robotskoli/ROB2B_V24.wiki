@@ -5,15 +5,9 @@ Setja upp GPS og stilla, fylgið þessum leiðbeiningum [Leiðbeiningar](https:/
 Sýnið kennara að allt virkar
 
 ### 2.hluti 25 stig
-Setj upp braut og gps borða, prófið gps kerfið í keppnisbraut, sýnið kennara að allt virkar
-
-Samsetning leiðbeiningar [hér](https://kb.vex.com/hc/en-us/articles/5191917493780-Mounting-the-Field-Control-System-to-the-V5-Portable-Competition-Field)
+Búip til array eða lista sem geymir 6 hnit sem vélmennið ekur eftir , þið ráðið hvaða hnit þið setjið inn.
 
 ### 3.hluti 50 stig
-Búð til ykkar eigin braut þ.e leið sem vélmenni fer með hjálp GPS
-Kóði til að styðjast við
-1. Drive to location (GPS þekkt byrjunarstaða)
-1. Drive to location (breytileg byrjubarstaða eða óþekkt)
-1. Drive to location (nota tangent eða hornaföll, óþekkt byrjunarstaða)
-1. Drive to location (Þekkt byrjunarstaða keyrir fyrst eftir x ás svo y ás)
+Búið til array eða lista sem geymir 6 hnit 30 cm frá hverju hniti er teningur með ýmist rauðum, grænum eða bláum lit.
+Vélmennið skynjar lit þegar hann finnur grænan á það að lyfta því og fara með á upphafs hnit.
 
